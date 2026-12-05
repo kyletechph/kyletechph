@@ -13,7 +13,6 @@ I love turning design ideas into clean, responsive interfaces and building the b
 - I'm a 3rd year student at Northwest Samar State University.
 
 **On going projects**
-- ERP CCIS Faculty
 - CarLoop
 - IronClad
 - Portfolio
