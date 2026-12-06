@@ -6,7 +6,7 @@ I love turning design ideas into clean, responsive interfaces and building the b
 
 **Tech Stack:** React, TypeScript, Vite, Node.js, Express, Figma, Supabase, MySql, Postgres, Xampp, Java, Next.js, Laravel, Php, Expo, C#, .NET., Vercel, Firebase, Cloudflare, Render.
 
-**AI Tools I Use:** Claude 🤖 for coding, debugging, and design ideas, Gemini ✨ for prompt writing.
+**AI Tools I Use:** Claude 🤖 for coding, debugging, and design ideas, Gemini ✨ for prompt writing, Antigravity IDE for whole code.
 
 **Fun Facts:**
 - I design in Figma before I write a single line of code.
