@@ -4,7 +4,7 @@ I'm **Kyle**, a UI/UX designer and full-stack developer based in the Philippines
 
 I love turning design ideas into clean, responsive interfaces and building the backend that powers them. I also enjoy brand identity and graphic design.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Languages:** TypeScript, JavaScript, PHP, Java, C#
 - **Frontend:** React, Next.js, Vite, Expo
