@@ -39,6 +39,7 @@ I love turning design ideas into clean, responsive interfaces and building the b
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+
 **AI Tools I Use:** Claude 🤖 for coding, debugging, and design ideas, Gemini ✨ for prompt writing, Antigravity IDE for whole code.
 
 **Fun Facts:**
