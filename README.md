@@ -22,5 +22,5 @@ I love turning design ideas into clean, responsive interfaces and building the b
 **On going projects**
 - CarLoop
 - IronClad
-- Portfolio
+
 
